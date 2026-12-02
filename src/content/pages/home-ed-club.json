@@ -46,7 +46,7 @@
       "tagline": "A different way to learn, a different place to belong",
       "body": "Every child learns differently. Some love being part of a group; others prefer a quieter start, their own pace, or simply the chance to discover what they're capable of outside a classroom.\n\nEmphasis is placed on relationships, individual interests and learning at an appropriate pace. We don't have expectations, we don't have barriers; we offer choice and freedom.\n\nSome children enjoy being part of a small group. Others feel more comfortable starting on their own, so we also offer 1-to-1 sessions, where a child can take part without pressure.\n\nEvery child brings their own strengths, interests and experiences. Our aim is to create opportunities for those qualities to be recognised, developed and built upon.",
       "image": {
-        "src": "/images/girl-horse-connection.jpeg",
+        "src": "/images/little_girl_petting_pony.jpeg",
         "alt": "Girl with a horse, looking into its eyes and holding its head",
         "focus": "top"
       },
@@ -256,7 +256,7 @@
       "heading": "Pony Club: weekends and after school",
       "body": "At school during the week? You can still join in. Our Pony Club runs fun sessions at weekends and after school, with pony care, riding, games and creative activities.\n\nNo previous horse experience is needed. Get in touch to find out about the next sessions.",
       "image": {
-        "src": "/images/ella-boy-peach-horse.jpeg",
+        "src": "/images/horse-closeup.jpg",
         "alt": "Children with a pony in the yard"
       },
       "imageSide": "left",
@@ -275,12 +275,12 @@
           "alt": "A girl in the yard with a dark horse, Peach the chow chow and two other dogs"
         },
         {
-          "src": "/images/tack-room-pony.jpg",
-          "alt": "A brown and white pony with its nose in a bucket, next to saddles and red rugs in the tack room"
-        },
-        {
           "src": "/images/path-nature.jpeg",
           "alt": "A narrow footpath between hedges, opening onto fields and hills"
+        },
+        {
+          "src": "/images/tack-room-pony.jpg",
+          "alt": "A brown and white pony with its nose in a bucket, next to saddles and red rugs in the tack room"
         }
       ]
     },
