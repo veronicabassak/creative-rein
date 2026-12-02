@@ -1,12 +1,12 @@
 {
-  "title": "Home-Ed Club near Bath: horses, nature and creative arts",
+  "title": "Home-Ed Club & Pony Club near Bath: horses, nature and creative arts",
   "description": "A Home Education Club near Bath combining horses, outdoor learning and creative arts. Small groups or 1-to-1, at the right pace for every child, with EHCP and EOTAS funding where applicable.",
   "sections": [
     {
       "_template": "hero",
       "variant": "page",
-      "heading": "Home Education Club",
-      "tagline": "Small groups, meaningful experiences",
+      "heading": "Home-Ed Club & Pony Club",
+      "tagline": "Term-time for home educators, weekends and after school for everyone",
       "lede": "Here at Creative Rein, time spent with us is so much more than learning about horses, creative art and the outdoors. It's about building a true connection with our wonderful horses, discovering new skills, exploring boundaries and feeling part of our family here.",
       "image": {
         "src": "/images/art-room-wide.jpg",
@@ -249,6 +249,22 @@
         }
       ],
       "note": "These are intended areas of development rather than guaranteed outcomes. Progress will depend on the individual child's needs, starting point, interests and level of engagement."
+    },
+    {
+      "_template": "textPhoto",
+      "id": "pony-club",
+      "heading": "Pony Club: weekends and after school",
+      "body": "At school during the week? You can still join in. Our Pony Club runs fun sessions at weekends and after school, with pony care, riding, games and creative activities.\n\nNo previous horse experience is needed. Get in touch to find out about the next sessions.",
+      "image": {
+        "src": "/images/ella-boy-peach-horse.jpeg",
+        "alt": "Children with a pony in the yard"
+      },
+      "imageSide": "left",
+      "background": "plain",
+      "link": {
+        "label": "Ask about Pony Club",
+        "href": "/contact/"
+      }
     },
     {
       "_template": "gallery",

@@ -1,13 +1,13 @@
 {
   "title": "Experiences and wellbeing with horses and ponies near Bath",
-  "description": "Time with our horses and ponies near Bath: quiet connection, mindful grooming, observation, grounding, mindful walks and creative reflection, for all ages.",
+  "description": "Time with our horses and ponies near Bath for all ages, from babies to 110 and beyond: quiet observation, mindful grooming, walks, drawing, photography, creative arts and sessions with our therapist.",
   "sections": [
     {
       "_template": "hero",
       "variant": "page",
       "heading": "Experiences & Wellbeing",
-      "tagline": "Wellbeing for everyone",
-      "lede": "Creative Rein's entire culture is based around connection, communication, transparency and collaboration.",
+      "tagline": "For all ages, from babies to 110 and beyond",
+      "lede": "Time with our horses and ponies, the countryside and our creative space. Creative Rein is built on connection, communication and collaboration, with people and horses alike.",
       "image": {
         "src": "/images/pony-resting-view.jpg",
         "alt": "A black pony lying down in the paddock, with Bathford and the valley behind"
@@ -29,69 +29,87 @@
       "_template": "textPhoto",
       "id": "his-story",
       "heading": "Let him into your heart",
-      "body": "All of our horses love humans, even those that have been badly treated.\n\nOur poor ex-racer was forced to race as a one-year-old. When he didn't perform as expected, he was left, moved on and pushed through auctions, as many horses of that age are in the world of racing. I rescued him only three months ago. He had scars, he was neglected and thin, with a sparse coat.\n\nYet now his scars are healing, he follows us around like a dog and likes to be involved in everything. He trusts us and we trust him.\n\nBecause of his experience, he holds a deeper connection with humans. Let him into your heart and he'll let you into his.",
+      "body": "All of our horses love humans, even those that have been badly treated.\n\nPoppet, our ex-racer, was raced as a one-year-old. When he didn't perform as expected, he was passed on through auctions, as so many young racehorses are. When I rescued him, he was scarred, neglected and thin, with a sparse coat.\n\nNow his scars are healing and he follows us around like a dog. Because of what he's been through, he holds a deeper connection with humans. Let him into your heart and he'll let you into his.",
       "image": {
-        "src": "/images/girl-petting-a-horse-in-stable.avif",
-        "alt": "A girl petting a horse in the stable"
+        "src": "/images/poppet.jpeg",
+        "alt": "Poppet, a dark bay ex-racehorse with a white star, looking over his stable door"
       },
-      "background": "oat"
+      "background": "oat",
+      "imageShape": "portrait"
     },
     {
       "_template": "list",
       "id": "activities",
-      "heading": "Wellbeing activities",
+      "heading": "Wellbeing and creative activities",
       "style": "pairs",
       "background": "plain",
       "items": [
         {
-          "title": "Quiet Connection",
-          "text": "Spending time beside our unique ponies and horses, noticing their breathing, movement and quiet resting habits.",
+          "title": "Quiet observation",
+          "text": "Sit quietly beside our horses and ponies and watch. They talk through their ears, eyes, posture and movement, and they notice far more than we think.",
           "image": {
             "src": "/images/three-horses-eating.jpeg",
             "alt": "Three horses eating outside the stables"
           }
         },
         {
-          "title": "Mindful Grooming",
-          "text": "Slow, gentle movements. Feel the undulations, the textures, sounds and sensations, but importantly, notice how the horse reacts, softens, enjoys, relaxes and embraces your touch.",
+          "title": "Mindful grooming",
+          "text": "Slow, gentle brushing. Feel the textures and the warmth, and notice how the horse softens and relaxes under your touch.",
           "image": {
             "src": "/images/grooming-kit.jpg",
             "alt": "A box of grooming brushes"
           }
         },
         {
-          "title": "Observation",
-          "text": "Observation is magical when discovering horses. They communicate angrily, softly, happily or with confusion in a matter of seconds, depending on you, another horse, danger or change. They communicate subtly through their ears, their eyes, posture and movement. Watch them.",
-          "image": {
-            "src": "/images/pony-dark-bay.jpg",
-            "alt": "Poppet looking over her stable door"
-          }
-        },
-        {
-          "title": "Breathing & Grounding",
-          "text": "Grounding yourself is paramount. Touching the warmth of a horse, feeling the muscle, closing your eyes and smelling their skin evokes an immense sense of peace.",
+          "title": "Breathing & grounding",
+          "text": "Touch the warmth of a horse, feel its muscles, close your eyes and breathe. It brings an immense sense of peace.",
           "image": {
             "src": "/images/pony-skewbald.jpg",
             "alt": "A brown and white pony looking out of its stable"
           }
         },
         {
-          "title": "Mindful Walks",
-          "text": "Wonderful mindful walks in beautiful countryside: gentle rolling hills and woodland paths with a myriad of birds, animals and wild flowers.",
+          "title": "Mindful walks and rides",
+          "text": "Rolling hills and woodland paths, full of birds, wildlife and wild flowers.",
           "image": {
             "src": "/images/path-nature.jpeg",
             "alt": "A footpath between hedges"
           }
         },
         {
-          "title": "Creative Reflection",
-          "text": "Part of our creative arts classroom, or you can enjoy it outside. Draw, paint, sketch, build, create, write or carve: whatever you feel and whatever you want.",
+          "title": "Draw what you see",
+          "text": "Sketch or paint the horses and the views, and collect leaves, berries, feathers and sticks on your walk or ride to use back in our creative space.",
+          "image": {
+            "src": "/images/boy-drawing.jpeg",
+            "alt": "A child drawing at a table"
+          }
+        },
+        {
+          "title": "Photography",
+          "text": "Capture the horses, the light and the countryside with your phone or a camera. A lovely way to slow down and really look.",
+          "image": {
+            "src": "/images/pony-dark-bay.jpg",
+            "alt": "A dark bay pony looking over a stable door"
+          }
+        },
+        {
+          "title": "Our creative space",
+          "text": "Draw, paint, sculpt, build, write or carve in our creative arts room, or outside when the weather is kind: whatever you feel and whatever you want.",
           "image": {
             "src": "/images/pottery-hands.jpeg",
             "alt": "A person's hands working with clay"
           }
+        },
+        {
+          "title": "Time with our therapist",
+          "text": "Our trained therapist can work with you alongside the horses and the creative arts. Ask us about one-to-one sessions.",
+          "image": {
+            "src": "/images/girl-horse-connection.jpeg",
+            "alt": "A girl resting her head against a horse"
+          }
         }
-      ]
+      ],
+      "intro": "Come on your own, with family or with friends. Choose one activity or mix a few together."
     },
     {
       "_template": "gallery",
@@ -101,6 +119,10 @@
           "src": "/images/cathy-with-pony-lane.jpg",
           "alt": "A woman leading a brown and white pony down a tree-lined lane",
           "focus": "top"
+        },
+        {
+          "src": "/images/saddle-and-paints.jpg",
+          "alt": "A saddle beside paints and brushes in the creative space"
         },
         {
           "src": "/images/berries-woods.jpeg",
@@ -113,10 +135,6 @@
         {
           "src": "/images/woodland-path.jpg",
           "alt": "A path through a green tunnel of trees"
-        },
-        {
-          "src": "/images/saddle-on-fence.jpg",
-          "alt": "A saddle resting on a fence beside the arena"
         }
       ]
     },
