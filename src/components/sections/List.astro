@@ -5,7 +5,7 @@ import { resolveImage, focusStyle } from '@/lib/images';
 
 type Props = SectionOf<'list'>;
 
-const { id, heading, intro, style, items, note, background, link } = Astro.props;
+const { id, heading, intro, style, items, note, imageShape, background, link } = Astro.props;
 const ListTag = style === 'steps' ? 'ol' : 'ul';
 ---
 
@@ -16,7 +16,7 @@ const ListTag = style === 'steps' ? 'ol' : 'ul';
       {intro && <p>{intro}</p>}
     </div>
 
-    <ListTag class:list={['items', `style-${style}`, `count-${items.length}`]}>
+    <ListTag class:list={['items', `style-${style}`, `count-${items.length}`, `shape-${imageShape}`]}>
       {
         items.map((item) => (
           <li class="item">
@@ -117,6 +117,14 @@ const ListTag = style === 'steps' ? 'ol' : 'ul';
     aspect-ratio: 4 / 3;
     object-fit: cover;
     border-radius: var(--radius-photo);
+  }
+
+  .style-columns.shape-square :global(.item-photo) {
+    aspect-ratio: 1 / 1;
+  }
+
+  .style-columns.shape-portrait :global(.item-photo) {
+    aspect-ratio: 3 / 4;
   }
 
   /* Pairs: title and text, separated by rules. */

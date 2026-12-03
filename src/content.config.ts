@@ -89,6 +89,8 @@ const list = z.object({
   ),
   /** A closing sentence under the list. */
   note: z.string().optional(),
+  /** Photo shape for the columns style: wide (default), square or tall. */
+  imageShape: z.enum(['landscape', 'square', 'portrait']).default('landscape'),
   background,
   link: link.optional(),
 });

@@ -32,24 +32,24 @@
           "title": "Meet the Ponies",
           "text": "Get to know our friendly ponies and discover their individual personalities.",
           "image": {
-            "src": "/images/pony-dark-bay.jpg",
-            "alt": "Poppet, a dark bay horse with a white star, looking over his stable door"
+            "src": "/images/veronica-hugging-poppet.jpg",
+            "alt": "Poppet looking over his stable door while a visitor in a pink coat gives him a hug"
           }
         },
         {
           "title": "Grooming & Pampering",
           "text": "Groom and decorate a real pony. Colour their manes and sparkle their tails.",
           "image": {
-            "src": "/images/grooming-kit.jpg",
-            "alt": "A blue grooming box full of brushes on a straw bale"
+            "src": "/images/washing-ponies.jpg",
+            "alt": "A chestnut and a white Shetland being sponged down in the yard"
           }
         },
         {
           "title": "Pony Rides",
           "text": "Enjoy a riding experience in the arena or out along our country woodland paths.",
           "image": {
-            "src": "/images/riding-in-the-arena.jpg",
-            "alt": "A rider trotting a black horse around the arena"
+            "src": "/images/rider-pov-watching-fileds.jpg",
+            "alt": "A rider's view between a dark pony's ears, looking out over green fields and hills"
           }
         }
       ],
@@ -57,7 +57,8 @@
       "link": {
         "label": "Ask about a party date",
         "href": "/contact/"
-      }
+      },
+      "imageShape": "portrait"
     },
     {
       "_template": "textPhoto",
