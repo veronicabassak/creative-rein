@@ -14,19 +14,12 @@
       }
     },
     {
-      "_template": "eventList",
-      "id": "whats-on",
-      "heading": "What's coming up?",
-      "intro": "Join us for magical celebrations, from Santa's Grotto and festive craft mornings to seasonal workshops and special events held throughout the year. Whether you're meeting the ponies, making something enchanting to take home, celebrating a birthday or enjoying a social occasion, our events bring together ponies, creativity and fun.",
-      "limit": 0
-    },
-    {
       "_template": "list",
       "id": "pony-parties",
       "heading": "Pony Parties",
       "intro": "A little pony magic. A lot of creativity. A birthday to remember.",
       "style": "columns",
-      "background": "oat",
+      "background": "plain",
       "items": [
         {
           "title": "Meet the Ponies",
@@ -82,7 +75,7 @@
         }
       ],
       "imageSide": "right",
-      "background": "plain"
+      "background": "oat"
     },
     {
       "_template": "list",
@@ -90,7 +83,7 @@
       "heading": "Workshops & group events",
       "intro": "Not everything here is about sparkly pony parties. We also host grown-ups, teams and private groups.",
       "style": "pairs",
-      "background": "oat",
+      "background": "plain",
       "items": [
         {
           "title": "Creative workshops",
@@ -131,6 +124,22 @@
       }
     },
     {
+      "_template": "textPhoto",
+      "id": "gift-vouchers",
+      "heading": "Gift Vouchers",
+      "body": "Give someone a little pony magic with a Creative Rein experience voucher. From festive adventures to memorable celebrations, there's something for everyone to enjoy, at any age.\n\nKeep an eye on our upcoming events, or get in touch to ask about parties, experiences and gift vouchers.",
+      "image": {
+        "src": "/images/ponies-eating-hay.jpg",
+        "alt": "Two horses eating hay side by side in the stable"
+      },
+      "imageSide": "left",
+      "background": "oat",
+      "link": {
+        "label": "Ask about a voucher",
+        "href": "/contact/"
+      }
+    },
+    {
       "_template": "priceList",
       "id": "prices",
       "heading": "Prices",
@@ -158,20 +167,11 @@
       ]
     },
     {
-      "_template": "textPhoto",
-      "id": "gift-vouchers",
-      "heading": "Gift Vouchers",
-      "body": "Give someone a little pony magic with a Creative Rein experience voucher. From festive adventures to memorable celebrations, there's something for everyone to enjoy, at any age.\n\nKeep an eye on our upcoming events, or get in touch to ask about parties, experiences and gift vouchers.",
-      "image": {
-        "src": "/images/ponies-eating-hay.jpg",
-        "alt": "Two horses eating hay side by side in the stable"
-      },
-      "imageSide": "left",
-      "background": "oat",
-      "link": {
-        "label": "Ask about a voucher",
-        "href": "/contact/"
-      }
+      "_template": "eventList",
+      "id": "whats-on",
+      "heading": "What's coming up?",
+      "intro": "Join us for magical celebrations, from Santa's Grotto and festive craft mornings to seasonal workshops and special events held throughout the year. Whether you're meeting the ponies, making something enchanting to take home, celebrating a birthday or enjoying a social occasion, our events bring together ponies, creativity and fun.",
+      "limit": 0
     },
     {
       "_template": "bookingBanner",
