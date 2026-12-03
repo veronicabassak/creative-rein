@@ -1,0 +1,287 @@
+{
+  "title": "Horses, ponies, riding and creative arts near Bath",
+  "description": "Creative Rein brings together horses, ponies, the outdoors and creative arts in Bathford, five minutes from Bath. Wellbeing for all ages, riding school and Pony Club, Home-Ed Club, Little Rein Club, events, parties and workshops.",
+  "sections": [
+    {
+      "_template": "hero",
+      "variant": "home",
+      "heading": "A calm place to connect, develop and inspire",
+      "lede": "A countryside haven above Bath, with horses, ponies and space to breathe. Come on your own, with friends or with the whole family. All ages welcome, from babes in arms upwards. No horse experience needed.",
+      "image": {
+        "src": "/images/girl-horse-black-and-white.jpeg",
+        "alt": "A girl with a horse"
+      },
+      "paths": [
+        {
+          "title": "Time with our horses and ponies",
+          "detail": "Experiences and wellbeing for all ages",
+          "href": "/experiences-and-wellbeing/"
+        },
+        {
+          "title": "I want to learn to ride",
+          "detail": "Riding School & Pony Club, weekends and evenings",
+          "href": "/riding-school-and-pony-club/"
+        },
+        {
+          "title": "I home educate",
+          "detail": "Tutors for ages 4 to 18, in small groups and 1-to-1",
+          "href": "/home-ed-club/"
+        },
+        {
+          "title": "I have a little one",
+          "detail": "Little Rein Club, where toddlers ride our Shetlands",
+          "href": "/little-rein-club/"
+        },
+        {
+          "title": "I want a party, an event or an experience",
+          "detail": "Pony parties, workshops and group events",
+          "href": "/events-and-pony-parties/"
+        }
+      ],
+      "showNextEvent": true
+    },
+    {
+      "_template": "textPhoto",
+      "heading": "Horses, the outdoors and creative arts",
+      "body": "Creative Rein is a place near Bath where everyone can spend time with horses and ponies, get outdoors and be creative.\n\nWe bring together horses, outdoor exploration and creative practice in a setting where everyone can discover and pursue different interests and ways of learning.\n\nEveryone is welcome: children of all ages, families, grown-ups on their own, friends and groups. We keep groups small, so everyone can go at their own pace.",
+      "image": {
+        "src": "/images/girl-greeting-black-pony.jpg",
+        "alt": "A girl leaning in to greet a black pony in the yard"
+      },
+      "moreImages": [
+        {
+          "src": "/images/paintbrushes-on-straw.jpg",
+          "alt": "A jar of paintbrushes and a watercolour palette on a straw bale beside a red girth"
+        },
+        {
+          "src": "/images/berries-woods.jpeg",
+          "alt": "Bright red hawthorn berries among green leaves"
+        }
+      ],
+      "imageSide": "right",
+      "background": "plain"
+    },
+    {
+      "_template": "list",
+      "id": "what-we-do",
+      "heading": "What you can do here",
+      "style": "columns",
+      "background": "oat",
+      "items": [
+        {
+          "title": "Little ones",
+          "image": {
+            "src": "/images/girl-laughing-with-a-horse.jpeg",
+            "alt": "A girl laughing with a horse",
+            "focus": "15%"
+          },
+          "points": [
+            "Little Rein Club: led rides on our Shetlands",
+            "Parent and child sessions",
+            "Grooming, feeding and pony care",
+            "Messy crafts and nature play"
+          ]
+        },
+        {
+          "title": "Children & teens",
+          "image": {
+            "src": "/images/girls_with_shetlands.jpeg",
+            "alt": "Two girls stroking a white and a chestnut Shetland pony in the yard",
+            "focus": "35%"
+          },
+          "points": [
+            "Riding lessons and hacks out",
+            "Pony Club at weekends and in the evenings",
+            "Stable management",
+            "Home-Ed Club with tutors, ages 4 to 18",
+            "Pony & craft parties",
+            "Seasonal events and holiday fun"
+          ]
+        },
+        {
+          "title": "Grown-ups & groups",
+          "image": {
+            "src": "/images/group_walk_cute.jpeg",
+            "alt": "A group walking Shetland ponies and Peach the chow chow down an autumn lane, with a rider ahead",
+            "focus": "65%"
+          },
+          "points": [
+            "Wellbeing time with the horses",
+            "Riding lessons and hacks out",
+            "Countryside walks with the ponies",
+            "Creative workshops: drawing, painting, photography",
+            "Sessions with our therapist",
+            "Team and business wellbeing days",
+            "Hen dos and private celebrations"
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "textPhoto",
+      "id": "experiences",
+      "heading": "Experiences & Wellbeing",
+      "tagline": "Wellbeing for everyone",
+      "body": "Quiet connection beside our ponies and horses, mindful grooming, wonderful walks through gentle rolling hills and woodland paths, and time to draw, paint, build or simply be.\n\nWhatever your age, come and spend some time with us.",
+      "image": {
+        "src": "/images/pony-resting-view.jpg",
+        "alt": "A black pony lying down in the paddock, with Bathford and the valley behind"
+      },
+      "imageSide": "left",
+      "background": "plain",
+      "link": {
+        "label": "More about experiences and wellbeing",
+        "href": "/experiences-and-wellbeing/"
+      }
+    },
+    {
+      "_template": "textPhoto",
+      "id": "riding",
+      "heading": "Riding School & Pony Club",
+      "tagline": "Lessons, hacks and stable skills",
+      "body": "Learn to ride and care for horses in a small, friendly yard. We teach riding lessons, take you out on hacks along quiet lanes and woodland paths, and share everything that goes into looking after a horse.\n\nOur Pony Club runs at weekends and in the evenings, so it fits around school.",
+      "image": {
+        "src": "/images/group_walk_pov_walking_dog.jpeg",
+        "alt": "Riders and Shetland ponies heading down a wet lane between autumn hedges, with Peach the chow chow on a lead"
+      },
+      "imageSide": "right",
+      "background": "oat",
+      "link": {
+        "label": "More about riding and Pony Club",
+        "href": "/riding-school-and-pony-club/"
+      }
+    },
+    {
+      "_template": "textPhoto",
+      "id": "home-ed",
+      "heading": "Home Education",
+      "tagline": "Small groups, meaningful experiences",
+      "body": "Creative Rein offers term-time learning to enrich your child's journey in life. Our weekly Home-Ed Club, led by our tutors for ages 4 to 18, combines creative arts, equine activities and outdoor learning. It's a place to develop, build experience and socialise.\n\nEach session has its own theme, with activities adapted to suit different ages and interests. Our small-group approach allows for a more personal experience, with time to explore individual interests as well as enjoying the social side of being part of an engaging group.\n\nNo previous horse experience is needed and riding is entirely optional. It's simply about being you.",
+      "image": {
+        "src": "/images/art-room-wide.jpg",
+        "alt": "The wooden art room, with a long table, chairs and paintings pegged along the wall"
+      },
+      "imageSide": "left",
+      "background": "plain",
+      "link": {
+        "label": "More about Home-Ed Club",
+        "href": "/home-ed-club/"
+      }
+    },
+    {
+      "_template": "textPhoto",
+      "id": "little-rein-club",
+      "heading": "Little Rein Club",
+      "tagline": "Toddler, Pre-School & Reception",
+      "body": "Little ones ride our gentle Shetland ponies, led by us every step of the way. We lead, they ride, and they learn safely: that is what makes Little Rein Club different from other toddler groups.\n\nSessions also bring together pony care, outdoor adventures, crafts and learning through play.",
+      "image": {
+        "src": "/images/toddler-and-pony.jpg",
+        "alt": "A toddler in a bobble hat standing at a stable door while a black pony leans down to sniff their hat"
+      },
+      "imageSide": "right",
+      "background": "oat",
+      "link": {
+        "label": "More about Little Rein Club",
+        "href": "/little-rein-club/"
+      }
+    },
+    {
+      "_template": "textPhoto",
+      "id": "events",
+      "heading": "Events, Parties & Workshops",
+      "tagline": "For children and grown-ups",
+      "body": "Pony & craft birthday parties, seasonal events and creative workshops. We also host private groups: team and business wellbeing days, hen dos and celebrations, in a relaxed countryside setting five minutes from Bath.",
+      "image": {
+        "src": "/images/art-room-paints.jpg",
+        "alt": "Bright paintings on clipboards above white drawers and jars of pens in the art room"
+      },
+      "imageSide": "left",
+      "background": "plain",
+      "link": {
+        "label": "See events, parties and workshops",
+        "href": "/events-and-pony-parties/"
+      }
+    },
+    {
+      "_template": "gallery",
+      "id": "meet-us",
+      "heading": "Meet the Ponies, Pets & Us",
+      "layout": "grid",
+      "items": [
+        {
+          "src": "/images/pony-dark-bay.jpg",
+          "alt": "Poppet, a dark bay ex-racehorse with a white star, resting his head over the stable door",
+          "name": "Poppet"
+        },
+        {
+          "src": "/images/quaver.jpeg",
+          "alt": "Quaver, a black pony with a white star, looking out over the stable door",
+          "name": "Quaver"
+        },
+        {
+          "src": "/images/shetlands_noses.jpeg",
+          "alt": "Two Shetland ponies, one chestnut and white and one white, poking their noses into the feed room",
+          "name": "Our Shetlands"
+        },
+        {
+          "src": "/images/cathy-and-charlie.jpg",
+          "alt": "Cathy and Charlie smiling with their arms around each other in front of the stables",
+          "name": "Cathy & Charlie",
+          "focus": "top"
+        },
+        {
+          "src": "/images/peach.jpg",
+          "alt": "Peach, a fluffy golden chow chow, walking across a field",
+          "name": "Peach"
+        },
+        {
+          "src": "/images/pudding.jpg",
+          "alt": "Pudding, a long-haired white cat, lounging on a wooden table",
+          "name": "Pudding"
+        }
+      ]
+    },
+    {
+      "_template": "gallery",
+      "layout": "strip",
+      "items": [
+        {
+          "src": "/images/three-horses-eating.jpeg",
+          "alt": "Three horses eating from buckets outside the stables"
+        },
+        {
+          "src": "/images/peach_and_brown_pony.jpeg",
+          "alt": "Peach the chow chow sitting beside a chestnut Shetland in the yard"
+        },
+        {
+          "src": "/images/peach_and_white_pony.jpeg",
+          "alt": "Peach the chow chow lying in the hay beside a white Shetland pony"
+        },
+        {
+          "src": "/images/ella-boy-peach-horse.jpeg",
+          "alt": "Two children in the yard with a dark horse, Peach the chow chow and a little black dog"
+        }
+      ]
+    },
+    {
+      "_template": "eventList",
+      "id": "whats-on",
+      "heading": "What's on",
+      "limit": 3,
+      "moreLink": {
+        "label": "All events, parties and workshops",
+        "href": "/events-and-pony-parties/"
+      }
+    },
+    {
+      "_template": "bookingBanner",
+      "heading": "Not sure where to start?",
+      "text": "Tell us who's coming and what you'd enjoy, and we will suggest where to begin.",
+      "button": {
+        "label": "Get in touch",
+        "href": "/contact/"
+      },
+      "showContact": true
+    }
+  ]
+}

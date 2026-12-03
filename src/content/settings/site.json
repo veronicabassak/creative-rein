@@ -16,7 +16,11 @@
       "href": "/experiences-and-wellbeing/"
     },
     {
-      "label": "Home-Ed & Pony Club",
+      "label": "Riding & Pony Club",
+      "href": "/riding-school-and-pony-club/"
+    },
+    {
+      "label": "Home-Ed Club",
       "href": "/home-ed-club/"
     },
     {
@@ -24,12 +28,8 @@
       "href": "/little-rein-club/"
     },
     {
-      "label": "Events & Parties",
+      "label": "Events, Parties & Workshops",
       "href": "/events-and-pony-parties/"
-    },
-    {
-      "label": "Partnership",
-      "href": "/partnership/"
     }
   ],
   "footerNav": [
@@ -42,15 +42,19 @@
       "href": "/experiences-and-wellbeing/"
     },
     {
-      "label": "Home-Ed & Pony Club",
+      "label": "Riding School & Pony Club",
+      "href": "/riding-school-and-pony-club/"
+    },
+    {
+      "label": "Home-Ed Club",
       "href": "/home-ed-club/"
     },
     {
-      "label": "Toddler, Pre-School & Reception",
+      "label": "Little Rein Club",
       "href": "/little-rein-club/"
     },
     {
-      "label": "Events & Pony Parties",
+      "label": "Events, Parties & Workshops",
       "href": "/events-and-pony-parties/"
     },
     {

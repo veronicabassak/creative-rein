@@ -1,0 +1,82 @@
+{
+  "title": "Riding School & Pony Club near Bath: lessons, hacks and stable management",
+  "description": "Riding lessons, hacks out, stable management and a weekend and evening Pony Club at Creative Rein in Bathford, five minutes from Bath.",
+  "sections": [
+    {
+      "_template": "hero",
+      "variant": "page",
+      "heading": "Riding School & Pony Club",
+      "tagline": "Lessons, hacks and stable skills",
+      "lede": "Learn to ride and care for horses in a small, friendly yard above Bath. Whether you are sitting on a pony for the first time or building on what you know, we teach at your pace.",
+      "image": {
+        "src": "/images/riding-in-the-arena.jpg",
+        "alt": "A rider trotting a black horse around the arena"
+      }
+    },
+    {
+      "_template": "textPhoto",
+      "id": "lessons",
+      "heading": "Riding lessons",
+      "body": "Lessons for beginners through to confident riders, in small groups or one to one. We build balance, confidence and a safe, kind way of riding, on horses and ponies we know inside out.",
+      "image": {
+        "src": "/images/saddle-on-fence.jpg",
+        "alt": "A saddle resting on a fence beside the arena, with a rider in the background",
+        "focus": "70%"
+      },
+      "imageSide": "right",
+      "background": "plain"
+    },
+    {
+      "_template": "textPhoto",
+      "id": "hacks",
+      "heading": "Hacks out",
+      "body": "Head out with us along quiet lanes and woodland paths around Bathford. Hacking is a lovely way to put your riding into practice and enjoy the countryside from the saddle.",
+      "image": {
+        "src": "/images/group_walk_pov_walking_dog.jpeg",
+        "alt": "Riders and Shetland ponies heading down a wet lane between autumn hedges",
+        "focus": "40%"
+      },
+      "imageSide": "left",
+      "background": "oat",
+      "imageShape": "square"
+    },
+    {
+      "_template": "textPhoto",
+      "id": "stable-management",
+      "heading": "Stable management",
+      "body": "Riding is only part of it. Learn to groom, tack up, muck out, feed and check over a horse, and to read how they are feeling, so you understand the whole horse, not just the ride.",
+      "image": {
+        "src": "/images/tack-room-pony.jpg",
+        "alt": "A pony looking into the tack room"
+      },
+      "imageSide": "right",
+      "background": "plain"
+    },
+    {
+      "_template": "textPhoto",
+      "id": "pony-club",
+      "heading": "Pony Club: weekends and evenings",
+      "body": "At school during the week? Our Pony Club runs at weekends and in the evenings. Members ride, learn stable management and work towards levels of achievement, building their skills step by step and celebrating every milestone.\n\nNo previous horse experience is needed.",
+      "image": {
+        "src": "/images/girls_with_shetlands.jpeg",
+        "alt": "Two girls stroking a white and a chestnut Shetland pony in the yard"
+      },
+      "imageSide": "left",
+      "background": "oat",
+      "link": {
+        "label": "Ask about Pony Club",
+        "href": "/contact/"
+      }
+    },
+    {
+      "_template": "bookingBanner",
+      "heading": "Ready to ride?",
+      "text": "Tell us the rider's age and experience, and we'll suggest where to start.",
+      "button": {
+        "label": "Get in touch",
+        "href": "/contact/"
+      },
+      "showContact": true
+    }
+  ]
+}

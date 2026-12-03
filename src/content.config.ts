@@ -20,8 +20,12 @@ const image = z.object({
   /**
    * Which part of the photo to keep when it has to be cropped to fit.
    * "top" keeps heads in portraits; leave it out for the middle.
+   * For finer control use a percentage from the top: "30%" keeps a bit
+   * below the top, "70%" a bit above the bottom.
    */
-  focus: z.enum(['top', 'center', 'bottom']).optional(),
+  focus: z
+    .union([z.enum(['top', 'center', 'bottom']), z.string().regex(/^\d{1,3}%$/, 'Use top, center, bottom or a percentage like "30%"')])
+    .optional(),
 });
 
 const link = z.object({
@@ -59,7 +63,7 @@ const textPhoto = z.object({
   moreImages: z.array(image).max(2).default([]),
   imageSide: z.enum(['left', 'right']).default('right'),
   /** Shape of the main photo frame. Use "portrait" for tall photos so nothing important is cut off. */
-  imageShape: z.enum(['landscape', 'portrait']).default('landscape'),
+  imageShape: z.enum(['landscape', 'square', 'portrait']).default('landscape'),
   background,
   link: link.optional(),
 });

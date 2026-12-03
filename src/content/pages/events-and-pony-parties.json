@@ -1,13 +1,13 @@
 {
-  "title": "Events and pony parties",
-  "description": "Seasonal events, pony and craft birthday parties and gift vouchers at Creative Rein in Bathford, five minutes from Bath. See dates and prices and book a place.",
+  "title": "Events, parties and workshops near Bath",
+  "description": "Seasonal events, pony and craft parties, creative workshops and private group events, from team wellbeing days to hen dos, at Creative Rein in Bathford, five minutes from Bath.",
   "sections": [
     {
       "_template": "hero",
       "variant": "page",
-      "heading": "Special Events, Celebrations & Experiences",
-      "tagline": "A little something special at Creative Rein",
-      "lede": "From seasonal celebrations and festive fun to pony experiences and creative parties, there's always something inspiring to get involved with at Creative Rein.",
+      "heading": "Events, Parties & Workshops",
+      "tagline": "For children and grown-ups",
+      "lede": "From seasonal celebrations and pony parties to creative workshops and private group days, there's always something inspiring to get involved with at Creative Rein.",
       "image": {
         "src": "/images/christmas-horse.jpeg",
         "alt": "A Christmas-themed horse"
@@ -33,7 +33,7 @@
           "text": "Get to know our friendly ponies and discover their individual personalities.",
           "image": {
             "src": "/images/pony-dark-bay.jpg",
-            "alt": "Poppet, a dark bay horse with a white star, looking over her stable door"
+            "alt": "Poppet, a dark bay horse with a white star, looking over his stable door"
           }
         },
         {
@@ -53,7 +53,7 @@
           }
         }
       ],
-      "note": "Prices start from £250 with Bugsy, our lead Shetland.",
+      "note": "Pony parties start from £250.",
       "link": {
         "label": "Ask about a party date",
         "href": "/contact/"
@@ -84,19 +84,70 @@
       "background": "plain"
     },
     {
+      "_template": "list",
+      "id": "workshops",
+      "heading": "Workshops & group events",
+      "intro": "Not everything here is about sparkly pony parties. We also host grown-ups, teams and private groups.",
+      "style": "pairs",
+      "background": "oat",
+      "items": [
+        {
+          "title": "Creative workshops",
+          "text": "Drawing, painting, photography and seasonal crafts in our creative space, with time among the horses for inspiration.",
+          "image": {
+            "src": "/images/saddle-and-paints.jpg",
+            "alt": "A saddle beside paints and brushes in the creative space"
+          }
+        },
+        {
+          "title": "Business & team days",
+          "text": "Relaxed wellbeing days for work groups: time with the horses, countryside walks and creative sessions, away from screens.",
+          "image": {
+            "src": "/images/quiet-observation.jpeg",
+            "alt": "The view between a horse's ears, looking out over green hills"
+          }
+        },
+        {
+          "title": "Hen dos & celebrations",
+          "text": "A different kind of get-together for friends: pony time, crafts and the countryside, with space to relax.",
+          "image": {
+            "src": "/images/quaver_and_poppet.jpeg",
+            "alt": "Quaver and Poppet looking over the field gate together"
+          }
+        },
+        {
+          "title": "Private group events",
+          "text": "Birthdays, reunions or an idea of your own. Tell us what you have in mind and we will shape the day around it.",
+          "image": {
+            "src": "/images/group_walk_cute.jpeg",
+            "alt": "A group walking Shetland ponies and Peach the chow chow down an autumn lane"
+          }
+        }
+      ],
+      "link": {
+        "label": "Ask about a workshop or group day",
+        "href": "/contact/"
+      }
+    },
+    {
       "_template": "priceList",
       "id": "prices",
       "heading": "Prices",
       "items": [
         {
           "name": "Pony party",
-          "detail": "With Bugsy, our lead Shetland",
+          "detail": "Pony and craft party",
           "price": "From £250"
         },
         {
           "name": "Christmas Pony & Craft Party",
           "detail": "Per child",
           "price": "£15"
+        },
+        {
+          "name": "Workshops and group events",
+          "detail": "For grown-ups, teams and private groups",
+          "price": "Ask us"
         },
         {
           "name": "Gift vouchers",
@@ -123,8 +174,8 @@
     },
     {
       "_template": "bookingBanner",
-      "heading": "Planning a party or after a voucher?",
-      "text": "Tell us the date you have in mind and how many children are coming.",
+      "heading": "Planning a party, workshop or group day?",
+      "text": "Tell us the date you have in mind and how many are coming.",
       "button": {
         "label": "Get in touch",
         "href": "/contact/"

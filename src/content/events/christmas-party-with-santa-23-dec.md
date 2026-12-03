@@ -15,5 +15,5 @@ image:
   src: /images/23_december_grotto.jpeg
   alt: "Poster: Special Pony & Craft Christmas Party with Santa, 23 December, 11am to 12.30pm, £35. Only 10 places."
 bookingUrl: https://book.creativerein.co.uk/special-pony-and-craft-christmas-party-with-santa-wed-23-dec-11am-1230pm
-soldOut: false
+soldOut: true
 ---

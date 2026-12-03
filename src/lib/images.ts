@@ -25,7 +25,12 @@ export function resolveImage(src: string): ImageMetadata {
 
 const focusPositions = { top: '50% 12%', center: '50% 50%', bottom: '50% 88%' } as const;
 
-/** Inline style for a photo's crop focus, or undefined to use the component's default. */
-export function focusStyle(focus?: keyof typeof focusPositions): string | undefined {
-  return focus ? `object-position: ${focusPositions[focus]}` : undefined;
+/**
+ * Inline style for a photo's crop focus, or undefined to use the component's default.
+ * Accepts top, center, bottom, or a percentage from the top such as "30%".
+ */
+export function focusStyle(focus?: string): string | undefined {
+  if (!focus) return undefined;
+  const position = focus in focusPositions ? focusPositions[focus as keyof typeof focusPositions] : `50% ${focus}`;
+  return `object-position: ${position}`;
 }

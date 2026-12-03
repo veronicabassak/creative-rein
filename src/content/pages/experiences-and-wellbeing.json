@@ -6,8 +6,7 @@
       "_template": "hero",
       "variant": "page",
       "heading": "Experiences & Wellbeing",
-      "tagline": "For all ages, from babies to 110 and beyond",
-      "lede": "Time with our horses and ponies, the countryside and our creative space. Creative Rein is built on connection, communication and collaboration, with people and horses alike.",
+      "lede": "Time with our horses and ponies, the countryside and our creative space. Creative Rein is built on connection, communication and collaboration, with people and horses alike. Open to all ages, from babes in arms upwards: individuals, friends and groups.",
       "image": {
         "src": "/images/pony-resting-view.jpg",
         "alt": "A black pony lying down in the paddock, with Bathford and the valley behind"
@@ -80,8 +79,8 @@
           "title": "Draw what you see",
           "text": "Sketch or paint the horses and the views, and collect leaves, berries, feathers and sticks on your walk or ride to bring back and use in your artwork.",
           "image": {
-            "src": "/images/boy-drawing.jpeg",
-            "alt": "A child drawing at a table"
+            "src": "/images/paintbrushes-on-straw.jpg",
+            "alt": "A jar of paintbrushes and a watercolour palette on a straw bale"
           }
         },
         {
@@ -141,7 +140,7 @@
     {
       "_template": "bookingBanner",
       "heading": "Come and spend some quiet time with the ponies",
-      "text": "Wellbeing sessions are arranged individually. Tell us what you are looking for.",
+      "text": "Wellbeing sessions are for everyone, whether individually, with friends, work groups, families or for a special event. Tell us what you are looking for.",
       "button": {
         "label": "Get in touch",
         "href": "/contact/"

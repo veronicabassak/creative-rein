@@ -1,12 +1,12 @@
 {
-  "title": "Home-Ed Club & Pony Club near Bath: horses, nature and creative arts",
+  "title": "Home-Ed Club near Bath: horses, nature and creative arts, ages 4 to 18",
   "description": "A Home Education Club near Bath combining horses, outdoor learning and creative arts. Small groups or 1-to-1, at the right pace for every child, with EHCP and EOTAS funding where applicable.",
   "sections": [
     {
       "_template": "hero",
       "variant": "page",
-      "heading": "Home-Ed Club & Pony Club",
-      "tagline": "Term-time for home educators, weekends and after school for everyone",
+      "heading": "Home Education Club",
+      "tagline": "Small groups, meaningful experiences",
       "lede": "Here at Creative Rein, time spent with us is so much more than learning about horses, creative art and the outdoors. It's about building a true connection with our wonderful horses, discovering new skills, exploring boundaries and feeling part of our family here.",
       "image": {
         "src": "/images/art-room-wide.jpg",
@@ -16,8 +16,8 @@
     {
       "_template": "textPhoto",
       "id": "sessions",
-      "heading": "Term-time sessions for ages 5 to 18",
-      "body": "We offer term-time sessions where children can spend a morning or afternoon covering horse management and riding, outdoor learning, and creative art and design. Weekly sessions run in six-week terms, with a final project combining all elements of learning.\n\nEach session has its own theme, with activities adapted to suit different ages and interests.\n\nOur small-scale setting offers a rare, personal way for children to enjoy the world of horses, explore the outdoors, discover new interests and express themselves through creative arts and practical activities.\n\nNo previous horse experience is needed and riding is entirely optional. It's simply about being you.",
+      "heading": "Term-time sessions for ages 4 to 18",
+      "body": "Our tutors teach from primary through to secondary age, up to 18 years.\n\nWe offer term-time sessions where children can spend a morning or afternoon covering horse management and riding, outdoor learning, and creative art and design. Weekly sessions run in six-week terms, with a final project combining all elements of learning.\n\nEach session has its own theme, with activities adapted to suit different ages and interests.\n\nOur small-scale setting offers a rare, personal way for children to enjoy the world of horses, explore the outdoors, discover new interests and express themselves through creative arts and practical activities.\n\nNo previous horse experience is needed and riding is entirely optional. It's simply about being you.",
       "image": {
         "src": "/images/grooming-kit.jpg",
         "alt": "A blue grooming box full of brushes on a straw bale, with a bit and red girth beside it"
@@ -70,7 +70,7 @@
       "_template": "list",
       "id": "typical-session",
       "heading": "A typical session",
-      "intro": "A typical session may include:",
+      "intro": "Sessions are led by our superb tutors, who teach children aged 4 to 18. A typical session may include:",
       "style": "steps",
       "background": "oat",
       "items": [
@@ -170,8 +170,8 @@
         {
           "title": "Creative arts and practical projects",
           "image": {
-            "src": "/images/boy-drawing.jpeg",
-            "alt": "A boy drawing at a table in the art room"
+            "src": "/images/girls_with_shetlands.jpeg",
+            "alt": "Two girls stroking a white and a chestnut Shetland pony in the yard"
           },
           "points": [
             "Drawing, painting and creating horse-inspired artwork",
@@ -249,22 +249,6 @@
         }
       ],
       "note": "These are intended areas of development rather than guaranteed outcomes. Progress will depend on the individual child's needs, starting point, interests and level of engagement."
-    },
-    {
-      "_template": "textPhoto",
-      "id": "pony-club",
-      "heading": "Pony Club: weekends and after school",
-      "body": "At school during the week? You can still join in. Our Pony Club runs fun sessions at weekends and after school, with pony care, riding, games and creative activities.\n\nNo previous horse experience is needed. Get in touch to find out about the next sessions.",
-      "image": {
-        "src": "/images/horse-closeup.jpg",
-        "alt": "Children with a pony in the yard"
-      },
-      "imageSide": "left",
-      "background": "plain",
-      "link": {
-        "label": "Ask about Pony Club",
-        "href": "/contact/"
-      }
     },
     {
       "_template": "gallery",

@@ -85,7 +85,7 @@ const current = Astro.url.pathname;
 
   .nav-wide ul {
     display: flex;
-    gap: clamp(1rem, 1.6vw, 1.75rem);
+    gap: clamp(0.75rem, 1.1vw, 1.75rem);
   }
 
   .nav-wide a,
@@ -179,7 +179,13 @@ const current = Astro.url.pathname;
 
   /* One row: logo, menu, Book button. Below this width the Menu button is used,
      because the full menu at this text size would not fit. */
-  @media (min-width: 78rem) {
+  @media (min-width: 90rem) {
+    /* A little wider than the page content, so the full menu and the
+       Book button fit without crowding. */
+    .bar {
+      max-width: 86rem;
+    }
+
     .nav-wide {
       display: block;
     }
