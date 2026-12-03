@@ -142,8 +142,9 @@
         {
           "title": "Equine-based learning and horse riding",
           "image": {
-            "src": "/images/grooming-kit.jpg",
-            "alt": "A blue grooming box full of brushes on a straw bale"
+            "src": "/images/quaver_and_poppet.jpeg",
+            "alt": "A blue grooming box full of brushes on a straw bale",
+            "focus": "10%"
           },
           "points": [
             "Grooming, caring for and learning about ponies and horses",
@@ -170,7 +171,7 @@
         {
           "title": "Creative arts and practical projects",
           "image": {
-            "src": "/images/girls_with_shetlands.jpeg",
+            "src": "/images/creative-project.jpeg",
             "alt": "Two girls stroking a white and a chestnut Shetland pony in the yard"
           },
           "points": [
