@@ -5,7 +5,9 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro check && astro build",
+    "cms": "tinacms dev -c \"astro dev\"",
+    "build": "tinacms build && astro check && astro build",
+    "build:site": "astro check && astro build",
     "preview": "astro preview"
   },
   "dependencies": {
@@ -16,5 +18,11 @@
     "@fontsource/atkinson-hyperlegible": "^5.3.0",
     "astro": "^7.4.12",
     "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "@tinacms/cli": "^4.0.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tinacms": "^3.15.2"
   }
 }

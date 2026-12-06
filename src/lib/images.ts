@@ -6,7 +6,8 @@ import type { ImageMetadata } from 'astro';
  * can resize and compress them at build time. This looks one up by file name.
  */
 const files = import.meta.glob<{ default: ImageMetadata }>(
-  '../assets/images/*.{jpg,jpeg,png,webp,avif}',
+  // Includes subfolders and upper-case extensions (IMG_1234.JPG from a phone).
+  '../assets/images/**/*.{jpg,jpeg,png,webp,avif,JPG,JPEG,PNG,WEBP,AVIF}',
   { eager: true },
 );
 
@@ -18,7 +19,9 @@ export function resolveImage(src: string): ImageMetadata {
   const name = src.split('/').pop() ?? src;
   const found = byName.get(name);
   if (!found) {
-    throw new Error(`Image "${src}" was not found in src/assets/images.`);
+    throw new Error(
+      `Image "${src}" was not found in src/assets/images. Check the file name, and that it is a JPG, PNG or WebP (not HEIC).`,
+    );
   }
   return found;
 }

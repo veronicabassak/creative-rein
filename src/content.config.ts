@@ -166,20 +166,46 @@ const section = z.discriminatedUnion('_template', [
 export type Section = z.infer<typeof section>;
 export type SectionOf<T extends Section['_template']> = Extract<Section, { _template: T }>;
 
+/**
+ * The editor (TinaCMS) can leave empty values behind when Charlie clears a
+ * field: "" or null, or a photo with no file chosen. Treat those as "not set"
+ * so an emptied field never breaks the build.
+ */
+function clean(value: unknown): unknown {
+  if (Array.isArray(value)) {
+    return value.map(clean).filter((item) => item !== undefined);
+  }
+  if (value && typeof value === 'object') {
+    const entries = Object.entries(value)
+      .map(([key, item]) => [key, clean(item)] as const)
+      .filter(([, item]) => item !== undefined);
+    const result = Object.fromEntries(entries);
+    // A photo whose file was removed.
+    if ('alt' in result && !('src' in result)) return undefined;
+    return Object.keys(result).length > 0 ? result : undefined;
+  }
+  if (value === null || value === '') return undefined;
+  return value;
+}
+
+const cleaned = <T extends z.ZodType>(schema: T) => z.preprocess((value) => clean(value) ?? {}, schema);
+
 const pages = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/content/pages' }),
-  schema: z.object({
-    title: z.string(),
-    description: z.string(),
-    /** Keep this page out of search results (e.g. the thank-you page). */
-    noindex: z.boolean().default(false),
-    sections: z.array(section),
-  }),
+  schema: cleaned(
+    z.object({
+      title: z.string(),
+      description: z.string(),
+      /** Keep this page out of search results (e.g. the thank-you page). */
+      noindex: z.boolean().default(false),
+      sections: z.array(section),
+    }),
+  ),
 });
 
 const events = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/events' }),
-  schema: z.object({
+  schema: cleaned(z.object({
     title: z.string(),
     /** Local UK time, e.g. 2026-12-12T10:00 */
     start: z.string().regex(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/),
@@ -192,7 +218,7 @@ const events = defineCollection({
     /** Where the Book button goes. Leave empty to send people to the contact page. */
     bookingUrl: z.string().optional(),
     soldOut: z.boolean().default(false),
-  }),
+  })),
 });
 
 const settings = defineCollection({
