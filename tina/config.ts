@@ -365,7 +365,10 @@ export default defineConfig({
         path: 'src/content/pages',
         format: 'json',
         ui: {
+          // Opens the page next to the form so Charlie sees changes as she types.
           // The file name becomes the web address: riding.json → /riding/, home.json → /
+          router: ({ document }) =>
+            document._sys.filename === 'home' ? '/' : `/${document._sys.filename}/`,
           filename: {
             description: 'Becomes the web address. Lowercase words with dashes, e.g. about-us',
             slugify: (values) =>

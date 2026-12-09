@@ -4,23 +4,26 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "astro dev",
-    "cms": "tinacms dev -c \"astro dev\"",
-    "build": "tinacms build && astro check && astro build",
-    "build:site": "astro check && astro build",
+    "dev": "tinacms dev -c \"astro dev\"",
+    "build": "tinacms build --content=local -c \"astro check && astro build\"",
+    "build:local": "tinacms build --local --skip-cloud-checks -c \"astro check && astro build\"",
     "preview": "astro preview"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
+    "@astrojs/netlify": "^8.2.14",
+    "@astrojs/node": "^11.1.15",
     "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.0",
     "@fontsource-variable/bricolage-grotesque": "^5.3.0",
     "@fontsource-variable/nunito": "^5.3.0",
     "@fontsource/atkinson-hyperlegible": "^5.3.0",
+    "@tinacms/astro": "^0.8.0",
     "astro": "^7.4.12",
     "typescript": "^6.0.3"
   },
   "devDependencies": {
     "@tinacms/cli": "^4.0.5",
+    "@types/node": "^22.20.7",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tinacms": "^3.15.2"

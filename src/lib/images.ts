@@ -16,8 +16,13 @@ const byName = new Map(
 );
 
 export function resolveImage(src: string): ImageMetadata {
-  const name = src.split('/').pop() ?? src;
+  const name = decodeURIComponent(src.split('/').pop() ?? src);
   const found = byName.get(name);
+  // A photo Charlie has just uploaded in the editor is not part of the site
+  // until the next build; show it from Tina's media server in the preview.
+  if (!found && /^https:\/\/assets\.tina\.io\//.test(src)) {
+    return { src, width: 1600, height: 1200, format: 'jpg' };
+  }
   if (!found) {
     throw new Error(
       `Image "${src}" was not found in src/assets/images. Check the file name, and that it is a JPG, PNG or WebP (not HEIC).`,

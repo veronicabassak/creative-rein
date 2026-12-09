@@ -1,28 +1,39 @@
 ---
 import type { GetStaticPaths } from 'astro';
-import { getCollection, type CollectionEntry } from 'astro:content';
+import { getCollection } from 'astro:content';
+import TinaIsland from '@tinacms/astro/TinaIsland.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import Sections from '@/components/Sections.astro';
+import PageBody from '@/components/islands/PageBody.astro';
+import { islands } from '@/lib/islands';
+import { getPage, toPage } from '@/lib/tina';
 
 /**
  * One route for every page in src/content/pages.
  * home.json becomes "/", anything else becomes "/<file-name>/".
+ *
+ * The sections are wrapped in <TinaIsland> so Charlie can edit them
+ * visually at /admin. Visitors just get the static page.
  */
 export const getStaticPaths = (async () => {
   const pages = await getCollection('pages');
   return pages.map((page) => ({
     params: { slug: page.id === 'home' ? undefined : page.id },
-    props: { page },
+    props: { id: page.id },
   }));
 }) satisfies GetStaticPaths;
 
 interface Props {
-  page: CollectionEntry<'pages'>;
+  id: string;
 }
 
-const { page } = Astro.props;
+const { id } = Astro.props;
+const result = await getPage(id);
+const page = toPage(result.data?.page);
+if (!page) throw new Error(`Page "${id}" could not be read from TinaCMS.`);
 ---
 
-<BaseLayout title={page.data.title} description={page.data.description} noindex={page.data.noindex}>
-  <Sections sections={page.data.sections} />
+<BaseLayout title={page.title} description={page.description} noindex={page.noindex}>
+  <TinaIsland name="page" wrapper={islands.page.wrapper} params={{ slug: id }} primary>
+    <PageBody page={result.data?.page} />
+  </TinaIsland>
 </BaseLayout>

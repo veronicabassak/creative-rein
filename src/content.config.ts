@@ -190,17 +190,22 @@ function clean(value: unknown): unknown {
 
 const cleaned = <T extends z.ZodType>(schema: T) => z.preprocess((value) => clean(value) ?? {}, schema);
 
+/** A whole page. Also used to check page data coming from the editor (src/lib/tina.ts). */
+export const pageSchema = cleaned(
+  z.object({
+    title: z.string(),
+    description: z.string(),
+    /** Keep this page out of search results (e.g. the thank-you page). */
+    noindex: z.boolean().default(false),
+    sections: z.array(section),
+  }),
+);
+
+export type PageData = z.infer<typeof pageSchema>;
+
 const pages = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/content/pages' }),
-  schema: cleaned(
-    z.object({
-      title: z.string(),
-      description: z.string(),
-      /** Keep this page out of search results (e.g. the thank-you page). */
-      noindex: z.boolean().default(false),
-      sections: z.array(section),
-    }),
-  ),
+  schema: pageSchema,
 });
 
 const events = defineCollection({

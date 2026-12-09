@@ -1,0 +1,18 @@
+---
+/**
+ * The editable part of every page: all its sections.
+ * Rendered by the page itself and, in the editor, re-rendered by
+ * /tina-island/page every time Charlie changes something.
+ */
+import Sections from '@/components/Sections.astro';
+import { rawSections, toPage, type TinaPage } from '@/lib/tina';
+
+interface Props {
+  page: TinaPage | null | undefined;
+}
+
+const { page } = Astro.props;
+const data = toPage(page);
+---
+
+{data ? <Sections sections={data.sections} raw={rawSections(page)} /> : <p class="container">This page has a problem. Check the last change.</p>}

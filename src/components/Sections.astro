@@ -1,4 +1,5 @@
 ---
+import { tinaField } from '@tinacms/astro/tina-field';
 import type { Section } from '@/content.config';
 import Hero from './sections/Hero.astro';
 import TextPhoto from './sections/TextPhoto.astro';
@@ -11,35 +12,33 @@ import ContactForm from './sections/ContactForm.astro';
 
 /**
  * Turns a page's list of sections into components.
- * To add a new kind of section: add its schema to src/content.config.ts,
- * create the component in ./sections, and add one line here.
+ * To add a new kind of section: add its schema to src/content.config.ts and
+ * tina/config.ts, create the component in ./sections, and add one line here.
+ *
+ * Each section sits in a <div data-tina-field> so clicking it in the visual
+ * editor opens that section's form.
  */
 interface Props {
   sections: Section[];
+  /** The same sections as TinaCMS returned them, for click-to-edit in the editor. */
+  raw?: unknown[];
 }
 
-const { sections } = Astro.props;
+const { sections, raw = [] } = Astro.props;
+const fieldFor = (index: number) => (raw[index] ? tinaField(raw[index] as object) : undefined);
 ---
 
 {
-  sections.map((section) => {
-    switch (section._template) {
-      case 'hero':
-        return <Hero {...section} />;
-      case 'textPhoto':
-        return <TextPhoto {...section} />;
-      case 'list':
-        return <List {...section} />;
-      case 'eventList':
-        return <EventList {...section} />;
-      case 'gallery':
-        return <Gallery {...section} />;
-      case 'priceList':
-        return <PriceList {...section} />;
-      case 'bookingBanner':
-        return <BookingBanner {...section} />;
-      case 'contactForm':
-        return <ContactForm {...section} />;
-    }
-  })
+  sections.map((section, index) => (
+    <div class="tina-section" data-tina-field={fieldFor(index)}>
+      {section._template === 'hero' && <Hero {...section} />}
+      {section._template === 'textPhoto' && <TextPhoto {...section} />}
+      {section._template === 'list' && <List {...section} />}
+      {section._template === 'eventList' && <EventList {...section} />}
+      {section._template === 'gallery' && <Gallery {...section} />}
+      {section._template === 'priceList' && <PriceList {...section} />}
+      {section._template === 'bookingBanner' && <BookingBanner {...section} />}
+      {section._template === 'contactForm' && <ContactForm {...section} />}
+    </div>
+  ))
 }
